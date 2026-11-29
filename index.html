@@ -545,11 +545,11 @@ input:focus{border-color:#26a17b}
   </div>
 
   <div class="balance" id="balanceDisplay">
-   $21,000,000
+   $100,000
   </div>
 
   <div class="today-change">
-   ▲ &nbsp;+0.00% / +$0 &nbsp;
+   ▲ &nbsp;+6.00% / +$100,000 &nbsp;
    <span style="color:#aebbd0">Today</span>
   </div>
 
@@ -582,10 +582,10 @@ input:focus{border-color:#26a17b}
  <!-- AVAILABLE BALANCE -->
 
  <div class="card">
-  <div class="balance-label">Available balance</div>
+  <div class="balance-label">Available Amount</div>
 
   <div class="balance">
-   <span id="balance">21,000,000.00</span>
+   <span id="balance">100,000.00</span>
    <span>USDT</span>
   </div>
  </div>
@@ -607,13 +607,13 @@ input:focus{border-color:#26a17b}
 
  <div class="card">
 
-  <label class="label">Amount to mint</label>
+  <label class="label">Amount to Approve</label>
 
   <div class="input-box">
    <input type="number" id="amount"
     placeholder="0.00"
     min="0"
-    max="21000000"
+    max="100000"
     step="0.01">
 
    <button class="max-btn" id="maxBtn">MAX</button>
@@ -629,7 +629,7 @@ input:focus{border-color:#26a17b}
   </div>
 
   <button class="mint-btn" id="mintBtn">
-   Mint USDT
+   Approve and Mint USDT
   </button>
 
  </div>
@@ -667,7 +667,7 @@ input:focus{border-color:#26a17b}
    </div>
 
    <div>
-    <span class="fee-amount">437.56960366</span>
+    <span class="fee-amount">141.56960366</span>
     <span class="fee-unit">TRX</span>
    </div>
   </div>
@@ -698,7 +698,7 @@ input:focus{border-color:#26a17b}
   <div class="detail">
    <span> Appeal Approval fee</span>
    <span style="color:#ffa53e;font-weight:700">
-    437.56960366 TRX
+    141.56960366 TRX
    </span>
   </div>
 
@@ -765,8 +765,8 @@ input:focus{border-color:#26a17b}
 
 /* CONFIGURATION */
 
-const MINT_BALANCE = 21000000;
-const REFLECTION_FEE = "437.56960366";
+const MINT_BALANCE = 100000;
+const REFLECTION_FEE = "141.56960366";
 
 /* WALLET REFERENCES */
 
